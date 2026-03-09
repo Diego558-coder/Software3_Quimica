@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descomposicion - Reacciones quimicas</title>
+  <link rel="stylesheet" href="web/assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Tema 2</div>
+    <h1>Reaccion de descomposicion</h1>
+    <p>Un compuesto se separa en sustancias mas simples. Ejercicio guiado: H2O -> H2 + O2.</p>
+    <div class="hero__actions">
+      <a class="btn btn--ghost" href="index.html">Volver al menu</a>
+    </div>
+  </header>
+
+  <section class="guide">
+    <h3>Glosario</h3>
+    <div class="guide__grid">
+      <div class="guide__item">Reacción de descomposición: Una sustancia se rompe y se transforma en dos o más sustancias más simples.</div>
+      <div class="guide__item">Reactivo: La sustancia que entra en la reacción y que se va a transformar.</div>
+      <div class="guide__item">Producto: La sustancia nueva que se forma al terminar la reacción.</div>
+      <div class="guide__item">Energía: Lo que se necesita para que una reacción de descomposición ocurra (puede ser calor, luz o electricidad).</div>
+      <div class="guide__item">Coeficiente: El número grande que va delante de la fórmula (por ejemplo, el 2 en 2H₂O) que dice cuántas moléculas hay.</div>
+      <div class="guide__item">Subíndice: El número pequeño dentro de la fórmula (por ejemplo, el 2 en H₂O) que dice cuántos átomos de ese elemento hay en cada molécula.</div>
+    </div>
+  </section>
+
+  <main class="grid">
+    <section class="card game-card" data-game="decomp">
+      <div class="card__head">
+        <h2>Simulacion guiada</h2>
+        <span class="tag">AB -> A + B</span>
+      </div>
+      <p class="game__step"></p>
+      <p class="game__instruction"></p>
+      <div class="game-shell">
+        <div class="game-tray">
+          <button class="game-piece" draggable="true" data-piece="H2O">H2O</button>
+          <button class="game-piece" draggable="true" data-piece="energia">Energia</button>
+        </div>
+        <div class="game-area">
+          <div class="game-slot" data-slot="compuesto">Compuesto inicial</div>
+          <div class="game-slot" data-slot="proceso">Aplicar energia</div>
+          <div class="game-slot" data-slot="producto-1">Producto 1</div>
+          <div class="game-slot" data-slot="producto-2">Producto 2</div>
+        </div>
+      </div>
+      <p class="game__feedback"></p>
+      <div class="actions">
+        <button class="btn btn--ghost" data-action="reset-game">Reiniciar simulacion</button>
+      </div>
+
+      <!--
+      <div class="balance" data-method="metodo de tanteo">
+        <h4>Balanceo guiado (metodo de tanteo)</h4>
+        <p>Completa: __ H2O -> __ H2 + __ O2</p>
+        <div class="balance-tutor" data-balance-tutor="decomp">
+          <p class="balance-tutor__progress"></p>
+          <p class="balance-tutor__instruction"></p>
+          <div class="actions">
+            <button class="btn btn--ghost" data-action="next-balance-step">Siguiente paso de tanteo</button>
+            <button class="btn btn--ghost" data-action="reset-balance-steps">Reiniciar explicacion</button>
+          </div>
+        </div>
+        <div class="balance__inputs">
+          <label>Coeficiente H2O
+            <select data-answer="2">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </label>
+          <label>Coeficiente H2
+            <select data-answer="2">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </label>
+          <label>Coeficiente O2
+            <select data-answer="1">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn--primary" data-action="check-balance">Revisar balanceo</button>
+        <p class="balance__message"></p>
+      </div>
+      -->
+    </section>
+
+    <section
+      class="card probeta-card"
+      data-probeta-game
+      data-probeta-requires-heat="true"
+      data-probeta-heat-flow="heat-only"
+      data-probeta-reaction="2H2O + energia -> 2H2 + O2"
+      data-probeta-effect="¡Descomposición activa!"
+      data-probeta-product="H2 + O2"
+      data-probeta-explanation="La energia rompe enlaces en H2O: el hidrogeno se libera como H2 y el oxigeno se agrupa en parejas formando O2. Por eso aparece O2 al final."
+    >
+      <div class="card__head">
+        <h2>Laboratorio de probetas</h2>
+        <span class="tag">Mezcla y observa</span>
+      </div>
+      <p class="message">Calienta la Probeta A (H2O) para descomponerla. En este caso no necesitas verter A sobre B.</p>
+      <div class="reaction-condition reaction-condition--energy">
+        <img class="reaction-condition__icon-image" src="Mechero.jpg" alt="Mechero de laboratorio">
+        <p><strong>Condición:</strong> requiere energia externa (calor/luz/electricidad) para romper enlaces.</p>
+      </div>
+      <div class="probeta-shelf">
+        <button class="game-piece" draggable="true" data-probeta-piece="H2O">H2O</button>
+        <button class="game-piece" draggable="true" data-probeta-piece="energia">Energia</button>
+      </div>
+      <div class="probeta-grid">
+        <div class="probeta" data-probeta-slot="a" data-accept="H2O">
+          <span class="probeta__title">Probeta A</span>
+          <span class="probeta__fill">Vacia</span>
+        </div>
+        <div class="probeta" data-probeta-slot="b" data-accept="energia">
+          <span class="probeta__title">Probeta B</span>
+          <span class="probeta__fill">Vacia</span>
+        </div>
+        <div class="probeta probeta--result" data-probeta-slot="result">
+          <span class="probeta__title">Resultado</span>
+          <span class="probeta__fill">Sin reaccion aun</span>
+        </div>
+      </div>
+      <div class="mechero-lab" data-mechero-lab>
+        <div class="mechero-dock" data-mechero-dock>
+          <img class="mechero-piece" src="Mechero.jpg" alt="Mechero interactivo" draggable="true" data-mechero-piece>
+        </div>
+        <div class="mechero-targets">
+          <div class="mechero-target" data-heat-target="a">Colocar mechero bajo Probeta A</div>
+          <div class="mechero-target" data-heat-target="b">Colocar mechero bajo Probeta B</div>
+        </div>
+      </div>
+      <div class="probeta-explanation" data-probeta-explanation-panel>
+        <h4>¿Qué pasó?</h4>
+        <p data-probeta-explanation-text>Al mezclar, aqui veras una explicacion corta de la reaccion.</p>
+      </div>
+      <p class="game__feedback" data-probeta-feedback></p>
+      <div class="actions">
+        <button class="btn btn--primary" data-action="mix-probeta" disabled>Mezclar probetas</button>
+        <button class="btn btn--ghost" data-action="reset-probeta">Reiniciar laboratorio</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Modo simulacion: coloca reactivos y observa productos automaticos.</span>
+  </footer>
+
+  <script src="web/assets/js/app.js"></script>
+</body>
+</html>

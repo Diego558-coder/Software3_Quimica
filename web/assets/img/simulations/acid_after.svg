@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#ecfeff"/>
+  <text x="60" y="90" font-size="44" font-family="Arial" fill="#0f766e" font-weight="700">Despues: neutralizacion (pH ~ 7)</text>
+  <rect x="180" y="150" width="840" height="440" rx="28" fill="#cffafe" stroke="#0e7490" stroke-width="6"/>
+  <rect x="240" y="320" width="720" height="210" rx="16" fill="#67e8f9" opacity="0.7"/>
+  <text x="410" y="290" font-size="42" font-family="Arial" fill="#111827" font-weight="700">H2O + NaCl</text>
+  <rect x="420" y="590" width="360" height="42" rx="20" fill="#22c55e"/>
+  <text x="555" y="620" text-anchor="middle" font-size="28" font-family="Arial" fill="#052e16" font-weight="700">pH 7</text>
+</svg>

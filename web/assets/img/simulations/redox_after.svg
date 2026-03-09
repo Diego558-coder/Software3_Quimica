@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#eff6ff"/>
+  <text x="60" y="90" font-size="44" font-family="Arial" fill="#1d4ed8" font-weight="700">Despues: transferencia de electrones</text>
+  <rect x="110" y="180" width="420" height="340" rx="24" fill="#dbeafe" stroke="#1e3a8a" stroke-width="5"/>
+  <text x="210" y="350" font-size="52" font-family="Arial" fill="#1e3a8a" font-weight="700">Fe2+ (oxidado)</text>
+  <text x="565" y="360" font-size="74" font-family="Arial" fill="#0ea5e9" font-weight="700">e- e- →</text>
+  <rect x="760" y="180" width="330" height="340" rx="24" fill="#fde68a" stroke="#92400e" stroke-width="5"/>
+  <text x="875" y="355" font-size="56" font-family="Arial" fill="#78350f" font-weight="700">Cu (reducido)</text>
+</svg>

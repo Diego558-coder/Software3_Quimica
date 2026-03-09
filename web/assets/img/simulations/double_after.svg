@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#fff7ed"/>
+  <text x="60" y="90" font-size="44" font-family="Arial" fill="#7c2d12" font-weight="700">Despues: precipitado AgCl + NaNO3 en solucion</text>
+  <rect x="250" y="150" width="700" height="450" rx="30" fill="#ffedd5" stroke="#9a3412" stroke-width="6"/>
+  <rect x="300" y="280" width="600" height="230" rx="18" fill="#fde68a" opacity="0.68"/>
+  <ellipse cx="600" cy="520" rx="220" ry="45" fill="#f3f4f6" stroke="#6b7280" stroke-width="3"/>
+  <text x="470" y="255" font-size="42" font-family="Arial" fill="#111827" font-weight="700">NaNO3 (aq)</text>
+  <text x="485" y="582" font-size="38" font-family="Arial" fill="#1f2937" font-weight="700">AgCl (s) precipitado</text>
+</svg>

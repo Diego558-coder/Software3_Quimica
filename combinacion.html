@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combinacion - Reacciones quimicas</title>
+  <link rel="stylesheet" href="web/assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Tema 1</div>
+    <h1>Reaccion de combinacion</h1>
+    <p>Dos sustancias se combinan para formar una nueva.</p>
+    <div class="hero__actions">
+      <a class="btn btn--ghost" href="index.html">Volver al menu</a>
+    </div>
+  </header>
+
+  <section class="guide">
+    <h3>Glosario</h3>
+    <div class="guide__grid">
+      <div class="guide__item">Reacción química: Cuando dos o más sustancias se transforman en otras nuevas, cambiando sus estructuras y formando nuevas sustancias.</div>
+      <div class="guide__item">Reactivos: Las sustancias iniciales que entran en la reacción (están al lado izquierdo de la ecuación).</div>
+      <div class="guide__item">Productos: Las sustancias nuevas que se crean al terminar la reacción (están al lado derecho de la ecuación).</div>
+      <div class="guide__item">Reacción de combinación: Cuando dos o más sustancias se unen para formar una sola sustancia nueva.</div>
+      <div class="guide__item">Ecuación química: La manera de escribir una reacción, mostrando qué entra, qué sale y con una flecha (→) que indica la transformación.</div>
+      <div class="guide__item">Energía de activación: La energía que se necesita para que la reacción pueda comenzar.</div>
+    </div>
+  </section>
+
+  <main class="grid">
+    <section class="card game-card" data-game="comb">
+      <div class="card__head">
+        <h2>Simulacion guiada</h2>
+        <span class="tag">A + B -> AB</span>
+      </div>
+      <p class="game__step"></p>
+      <p class="game__instruction"></p>
+      <div class="game-shell">
+        <div class="game-tray">
+          <button class="game-piece" draggable="true" data-piece="H2">H2</button>
+          <button class="game-piece" draggable="true" data-piece="O2">O2</button>
+          <button class="game-piece" draggable="true" data-piece="energia">Energia</button>
+        </div>
+        <div class="game-area">
+          <div class="game-slot" data-slot="reactivo-1">Reactivo 1</div>
+          <div class="game-slot" data-slot="reactivo-2">Reactivo 2</div>
+          <div class="game-slot" data-slot="proceso">Activacion</div>
+          <div class="game-slot" data-slot="producto">Producto</div>
+        </div>
+      </div>
+      <p class="game__feedback"></p>
+      <div class="actions">
+        <button class="btn btn--primary" data-action="reset-game">Reiniciar simulacion</button>
+      </div>
+    </section>
+
+    <section
+      class="card probeta-card"
+      data-probeta-game
+      data-probeta-theme="comb"
+      data-probeta-requires-heat="true"
+      data-probeta-heat-flow="after-mix"
+      data-probeta-reaction="H2 + O2 -> H2O"
+      data-probeta-effect="¡Fusión lograda!"
+      data-probeta-product="H2O"
+      data-probeta-explanation="Al mezclar H2 y O2 se forma una mezcla intermedia; al aplicar calor de activacion, se rompen enlaces y los atomos se reorganizan para formar agua (H2O), un compuesto nuevo y mas estable."
+    >
+      <div class="card__head">
+        <h2>Laboratorio de probetas</h2>
+        <span class="tag">Mezcla y observa</span>
+      </div>
+      <div class="probeta-sequence" data-probeta-sequence>
+        <div class="probeta-sequence__item" data-seq-step="1">
+          <span>1</span>
+          <p>Mezclar Probeta A + B</p>
+        </div>
+        <div class="probeta-sequence__item" data-seq-step="2">
+          <span>2</span>
+          <p>Aplicar mechero en Resultado</p>
+        </div>
+        <div class="probeta-sequence__item" data-seq-step="3">
+          <span>3</span>
+          <p>Se forma el producto</p>
+        </div>
+      </div>
+      <p class="message">Primero combina Probeta A y B; despues aplica calor en la probeta de resultado para activar la reaccion.</p>
+      <div class="reaction-condition reaction-condition--energy">
+        <img class="reaction-condition__icon-image" src="Mechero.jpg" alt="Mechero de laboratorio">
+        <p><strong>Condición:</strong> requiere aporte de energia de activacion (calor/chispa) para iniciar la reaccion.</p>
+      </div>
+      <div class="probeta-shelf">
+        <button class="game-piece" draggable="true" data-probeta-piece="H2">H2</button>
+        <button class="game-piece" draggable="true" data-probeta-piece="O2">O2</button>
+      </div>
+      <div class="probeta-grid">
+        <div class="probeta" data-probeta-slot="a" data-accept="H2">
+          <span class="probeta__title">Probeta A</span>
+          <span class="probeta__fill">Vacia</span>
+        </div>
+        <div class="probeta" data-probeta-slot="b" data-accept="O2">
+          <span class="probeta__title">Probeta B</span>
+          <span class="probeta__fill">Vacia</span>
+        </div>
+        <div class="probeta probeta--result" data-probeta-slot="result">
+          <span class="probeta__title">Resultado</span>
+          <span class="probeta__fill">Sin reaccion aun</span>
+        </div>
+      </div>
+      <div class="mechero-lab" data-mechero-lab>
+        <div class="mechero-dock" data-mechero-dock>
+          <img class="mechero-piece" src="Mechero.jpg" alt="Mechero interactivo" draggable="true" data-mechero-piece>
+        </div>
+        <div class="mechero-targets">
+          <div class="mechero-target" data-heat-target="a">Colocar mechero bajo Probeta A</div>
+          <div class="mechero-target" data-heat-target="b">Colocar mechero bajo Probeta B</div>
+        </div>
+      </div>
+      <div class="probeta-explanation" data-probeta-explanation-panel>
+        <h4>¿Qué pasó?</h4>
+        <p data-probeta-explanation-text>Al mezclar, aqui veras una explicacion corta de la reaccion.</p>
+      </div>
+      <p class="game__feedback" data-probeta-feedback></p>
+      <div class="actions">
+        <button class="btn btn--primary" data-action="mix-probeta" disabled>Mezclar probetas</button>
+        <button class="btn btn--ghost" data-action="reset-probeta">Reiniciar laboratorio</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Modo simulacion: sigue el mensaje y mueve cada pieza en orden.</span>
+  </footer>
+
+  <script src="web/assets/js/app.js"></script>
+</body>
+</html>

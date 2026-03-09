@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desplazamiento simple - Reacciones quimicas</title>
+  <link rel="stylesheet" href="web/assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Tema 3</div>
+    <h1>Reaccion de desplazamiento simple</h1>
+    <p>Un elemento mas reactivo reemplaza a otro en un compuesto.</p>
+    <div class="hero__actions">
+      <a class="btn btn--ghost" href="index.html">Volver al menu</a>
+    </div>
+  </header>
+
+  <section class="guide">
+    <h3>Glosario</h3>
+    <div class="guide__grid">
+      <div class="guide__item">Reacción de desplazamiento: Cuando un elemento más reactivo ("fuerte") entra a un compuesto y saca a otro elemento menos reactivo ("débil").</div>
+      <div class="guide__item">Reactividad: Qué tan fácil es para un elemento participar en una reacción (algunos elementos son más "activos" que otros).</div>
+      <div class="guide__item">Compuesto: Una sustancia formada por dos o más elementos unidos químicamente (por ejemplo, CuSO₄ está hecho de Cu, S y O).</div>
+      <div class="guide__item">Ion: Un átomo o grupo de átomos que tiene carga eléctrica porque ganó o perdió electrones (más o menos, como estar cargado).</div>
+      <div class="guide__item">Electrón: Una partícula muy pequeña con carga negativa que rodea el núcleo del átomo y se puede transferir entre elementos.</div>
+      <div class="guide__item">Metal: Un elemento que tiende a perder electrones en las reacciones y se vuelve positivo (como Zn, Cu, Fe).</div>
+    </div>
+  </section>
+
+  <main class="grid">
+    <section class="card game-card" data-game="single">
+      <div class="card__head">
+        <h2>Simulacion guiada</h2>
+        <span class="tag">A + BC -> AC + B</span>
+      </div>
+      <p class="game__step"></p>
+      <p class="game__instruction"></p>
+      <div class="game-shell">
+        <div class="game-tray">
+          <button class="game-piece" draggable="true" data-piece="Zn">Zn</button>
+          <button class="game-piece" draggable="true" data-piece="CuSO4">CuSO4</button>
+        </div>
+        <div class="game-area">
+          <div class="game-slot" data-slot="reactivo-1">Reactivo libre</div>
+          <div class="game-slot" data-slot="reactivo-2">Compuesto reactivo</div>
+          <div class="game-slot" data-slot="producto-1">Compuesto final</div>
+          <div class="game-slot" data-slot="producto-2">Elemento desplazado</div>
+        </div>
+      </div>
+      <p class="game__feedback"></p>
+      <div class="actions">
+        <button class="btn btn--primary" data-action="reset-game">Reiniciar simulacion</button>
+      </div>
+    </section>
+
+    <section class="card reaction-sim-card" data-advanced-sim data-sim-type="single" data-ion-metal="Cu" data-solution-name="CuSO4">
+      <div class="card__head">
+        <h2>Simulacion aplicada</h2>
+        <span class="tag">Desplazamiento simple</span>
+      </div>
+      <p class="message">Arrastra un metal solido hacia la solucion ionica para verificar si desplaza al cobre.</p>
+      <div class="reaction-condition reaction-condition--reactive">
+        <span class="reaction-condition__icon">⚙️</span>
+        <p><strong>Regla:</strong> solo hay reaccion si el metal agregado es mas reactivo que el cobre.</p>
+      </div>
+
+      <div class="sim-image-grid">
+        <figure class="sim-image-card">
+          <img src="web/assets/img/simulations/single_before.svg" alt="Reactivos antes de la reaccion de desplazamiento" loading="lazy">
+          <figcaption>Antes: metal + solucion ionica</figcaption>
+        </figure>
+        <figure class="sim-image-card">
+          <img src="web/assets/img/simulations/single_after.svg" alt="Resultado de desplazamiento con nuevos productos" loading="lazy" data-sim-after-image>
+          <figcaption data-sim-after-caption>Despues: productos si la reactividad es favorable</figcaption>
+        </figure>
+      </div>
+
+      <div class="sim-layout">
+        <div class="sim-source-list">
+          <button class="sim-chip sim-chip--with-icon" draggable="true" data-sim-item="Zn" data-item-kind="metal">
+            <img src="Zn.webp" alt="Icono de zinc" loading="lazy">
+            <span>Zn (reactivo)</span>
+          </button>
+          <button class="sim-chip sim-chip--with-icon" draggable="true" data-sim-item="Fe" data-item-kind="metal">
+            <img src="Fe.png" alt="Icono de hierro" loading="lazy">
+            <span>Fe (reactivo)</span>
+          </button>
+          <button class="sim-chip sim-chip--with-icon" draggable="true" data-sim-item="Ag" data-item-kind="metal">
+            <img src="Ag.webp" alt="Icono de plata" loading="lazy">
+            <span>Ag (menos reactivo)</span>
+          </button>
+        </div>
+        <div class="sim-dropzone" data-sim-dropzone>
+          <h4>Solucion ionica</h4>
+          <p>CuSO4 (contiene Cu2+)</p>
+          <small>Suelta aqui el metal para probar la reaccion.</small>
+        </div>
+      </div>
+
+      <div class="sim-formula-box" data-sim-formula-box>
+        <p class="sim-formula-line"><strong>Antes:</strong> <span data-formula-before>Metal + CuSO4</span></p>
+        <p class="sim-formula-line"><strong>Despues:</strong> <span data-formula-after>Sin cambio aun</span></p>
+      </div>
+
+      <div class="sim-result-box" data-sim-visual>
+        <p class="sim-result__line" data-sim-primary>Sin reaccion aun.</p>
+        <p class="sim-result__line" data-sim-secondary>Resultado de productos: pendiente.</p>
+      </div>
+
+      <div class="sim-explanation" data-sim-explanation-panel>
+        <h4>¿Que paso?</h4>
+        <p data-sim-explanation-text>Cuando completes la accion, aqui aparece la explicacion.</p>
+      </div>
+
+      <p class="game__feedback" data-sim-feedback></p>
+      <div class="actions">
+        <button class="btn btn--ghost" data-action="reset-advanced-sim">Reiniciar simulacion</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Modo simulacion: mueve Zn y observa como desplaza al cobre.</span>
+  </footer>
+
+  <script src="web/assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acido - base - Reacciones quimicas</title>
+  <link rel="stylesheet" href="web/assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Tema 5</div>
+    <h1>Reaccion acido - base</h1>
+    <p>Acido + base -> sal + agua. Ajusta el pH a 7.</p>
+    <div class="hero__actions">
+      <a class="btn btn--ghost" href="index.html">Volver al menu</a>
+    </div>
+  </header>
+
+  <section class="guide">
+    <h3>Glosario</h3>
+    <div class="guide__grid">
+      <div class="guide__item">Ácido: Una sustancia que suelta iones H⁺ (protones) en agua, haciendo que la solución sea más ácida con pH menor que 7.</div>
+      <div class="guide__item">Base: Una sustancia que suelta iones OH⁻ en agua, haciendo que la solución sea más básica con pH mayor que 7.</div>
+      <div class="guide__item">Neutralización: La reacción entre un ácido y una base donde los H⁺ y OH⁻ se unen para formar agua, anulando la acidez/basicidad.</div>
+      <div class="guide__item">pH: Un número del 0 al 14 que mide qué tan ácida o básica es una sustancia. 7 = neutro, menos que 7 = ácido, más que 7 = básico.</div>
+      <div class="guide__item">Sal: El compuesto que queda después de una reacción ácido-base, formado por los iones que no se combinaron para hacer agua.</div>
+      <div class="guide__item">Protón (H⁺): Un ión de hidrógeno que es lo que hace que un ácido sea ácido (se suelta en reacciones ácidas).</div>
+    </div>
+  </section>
+
+  <main class="grid">
+    <section class="card reaction-sim-card acid-story-card" data-acid-story-game>
+      <div class="card__head">
+        <h2>Juego aplicado con indicador de repollo</h2>
+        <span class="tag">Repollo + limon + bicarbonato</span>
+      </div>
+
+      <div class="character-guide character-guide--top">
+        <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guia">
+        <p id="acidGuideTop" class="character-guide__text character-guide__text--lg">El repollo morado sirve como indicador natural de pH: en acido se vuelve rosado y en base cambia hacia azul. El limon aporta acido citrico y el bicarbonato aporta una base.</p>
+      </div>
+
+      <p id="acidInstruction" class="message">Primero observa los materiales: repollo (indicador), limon (acido) y bicarbonato (base).</p>
+
+      <div class="reaction-condition reaction-condition--aqueous">
+        <span class="reaction-condition__icon">🧪</span>
+        <p id="acidPhaseLabel"><strong>Fase 1:</strong> ¡Robemos el Limón! Los limones tienen Ácido Cítrico. Arrástralo al vaso para ver qué pasa.</p>
+      </div>
+
+      <div class="acid-story-layout">
+        <div class="acid-story-items">
+          <h4>Materiales para arrastrar</h4>
+          <img id="acidLemonItem" class="acid-story-item" src="image/limon.png" alt="Limon" draggable="true">
+          <img id="acidBicarbonateItem" class="acid-story-item hidden" src="image/bicarbonato.png" alt="Bicarbonato" draggable="true">
+        </div>
+
+        <div id="acidDropZone" class="acid-story-dropzone" data-acid-dropzone>
+          <h4>Vaso con indicador de repollo</h4>
+          <img id="acidCabbageImage" class="acid-story-beaker" src="image/repollo.png" alt="Vaso con repollo morado" loading="lazy">
+          <p id="acidDropHint">Suelta aqui el limon para iniciar el cambio de color.</p>
+        </div>
+      </div>
+
+      <div class="sim-result-box">
+        <p id="acidPrimaryResult" class="sim-result__line">Estado: vaso de repollo en color original.</p>
+        <p id="acidSecondaryResult" class="sim-result__line">pH estimado actual: cercano a neutro.</p>
+      </div>
+
+      <div class="sim-explanation">
+        <h4>¿Que paso?</h4>
+        <p id="acidExplanationText">El juego se activa en dos fases: primero agrega acido (limon) para bajar el pH, luego agrega base (bicarbonato) para subirlo.</p>
+      </div>
+
+      <div class="actions">
+        <button id="acidResetBtn" class="btn btn--ghost" type="button">Reiniciar juego</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Modo simulacion: identifica reactivos y arma los productos.</span>
+  </footer>
+
+  <script src="web/assets/js/acid-base-game.js"></script>
+</body>
+</html>

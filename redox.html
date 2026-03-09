@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oxidacion - reduccion - Reacciones quimicas</title>
+  <link rel="stylesheet" href="web/assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Tema 6</div>
+    <h1>Oxidacion - reduccion</h1>
+    <p>Oxidacion = pierde electrones. Reduccion = gana electrones.</p>
+    <div class="hero__actions">
+      <a class="btn btn--ghost" href="index.html">Volver al menu</a>
+    </div>
+  </header>
+
+  <section class="guide">
+    <h3>Glosario</h3>
+    <div class="guide__grid">
+      <div class="guide__item">Oxidación: Cuando un elemento pierde electrones en una reacción, aumentando su carga positiva (por ejemplo, Fe se convierte en Fe²⁺).</div>
+      <div class="guide__item">Reducción: Cuando un elemento gana electrones en una reacción, aumentando su carga negativa (por ejemplo, Cu²⁺ se convierte en Cu).</div>
+      <div class="guide__item">Reacción redox: Una reacción donde un elemento pierde electrones y otro los gana al mismo tiempo, transferiéndose electrones entre ellos.</div>
+      <div class="guide__item">Agente oxidante: La sustancia que recibe electrones en la reacción (se reduce) y hace que otra sustancia se oxide. Es el que "quita" electrones.</div>
+      <div class="guide__item">Agente reductor: La sustancia que entrega electrones en la reacción (se oxida) y hace que otra sustancia se reduzca. Es el que "da" electrones.</div>
+      <div class="guide__item">Número de oxidación: Un número asignado a un elemento que indica cuántos electrones ha ganado o perdido en una reacción.</div>
+    </div>
+  </section>
+
+  <main class="grid">
+    <section class="card game-card" data-game="redox">
+      <div class="card__head">
+        <h2>Simulacion guiada</h2>
+        <span class="tag">Transferencia de e-</span>
+      </div>
+      <div class="character-guide character-guide--top">
+        <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guia">
+        <p class="character-guide__text character-guide__text--lg">Soy tu guia: identifica quien se oxida y quien se reduce para entender la transferencia de electrones.</p>
+      </div>
+      <p class="game__step"></p>
+      <p class="game__instruction"></p>
+      <div class="game-shell">
+        <div class="game-tray">
+          <button class="game-piece" draggable="true" data-piece="Fe">Fe</button>
+          <button class="game-piece" draggable="true" data-piece="Cu2+">Cu2+</button>
+          <button class="game-piece" draggable="true" data-piece="e-">e-</button>
+        </div>
+        <div class="game-area">
+          <div class="game-slot" data-slot="donador">Especie oxidada</div>
+          <div class="game-slot" data-slot="aceptor">Especie reducida</div>
+          <div class="game-slot" data-slot="transferencia">Transferencia e-</div>
+          <div class="game-slot" data-slot="producto-1">Producto oxidado</div>
+          <div class="game-slot" data-slot="producto-2">Producto reducido</div>
+        </div>
+      </div>
+      <p class="game__feedback"></p>
+      <div class="actions">
+        <button class="btn btn--ghost" data-action="reset-game">Reiniciar simulacion</button>
+      </div>
+
+      <!--
+      <div class="balance" data-method="metodo redox">
+        <h4>Balanceo guiado (metodo redox)</h4>
+        <p>Completa en medio acido: __ MnO4- + __ Fe2+ + __ H+ -> __ Mn2+ + __ Fe3+ + __ H2O</p>
+        <div class="balance__inputs">
+          <label>MnO4-
+            <select data-answer="1">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+          <label>Fe2+
+            <select data-answer="5">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+          <label>H+
+            <select data-answer="8">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+          <label>Mn2+
+            <select data-answer="1">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+          <label>Fe3+
+            <select data-answer="5">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+          <label>H2O
+            <select data-answer="4">
+              <option value="">-</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn--primary" data-action="check-balance">Revisar balanceo</button>
+        <p class="balance__message"></p>
+      </div>
+      -->
+    </section>
+
+    <section class="card reaction-sim-card" data-advanced-sim data-sim-type="redox">
+      <div class="card__head">
+        <h2>Simulacion aplicada</h2>
+        <span class="tag">Oxidacion - reduccion</span>
+      </div>
+      <div class="character-guide character-guide--top">
+        <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guia">
+        <p class="character-guide__text character-guide__text--lg">Arrastra un reductor y un oxidante a la zona de contacto; arriba te explico si hubo reaccion redox y por que.</p>
+      </div>
+      <p class="message">Arrastra un agente reductor y un agente oxidante para verificar si hay transferencia de electrones.</p>
+      <div class="reaction-condition reaction-condition--medium">
+        <span class="reaction-condition__icon">⚡</span>
+        <p><strong>Regla:</strong> la reaccion solo ocurre si el reductor puede ceder electrones al oxidante.</p>
+      </div>
+
+      <div class="sim-image-grid">
+        <figure class="sim-image-card">
+          <img src="web/assets/img/simulations/redox_before.svg" alt="Estado inicial de reaccion redox" loading="lazy">
+          <figcaption>Antes: reductor y oxidante separados</figcaption>
+        </figure>
+        <figure class="sim-image-card">
+          <img src="web/assets/img/simulations/redox_after.svg" alt="Estado final con transferencia de electrones" loading="lazy" data-sim-after-image>
+          <figcaption data-sim-after-caption>Despues: transferencia de electrones y cambio de estado</figcaption>
+        </figure>
+      </div>
+
+      <div class="sim-layout">
+        <div class="sim-source-list">
+          <button class="sim-chip" draggable="true" data-sim-item="Fe" data-item-kind="reductor">Fe (reductor)</button>
+          <button class="sim-chip" draggable="true" data-sim-item="Cu" data-item-kind="reductor">Cu (reductor debil)</button>
+          <button class="sim-chip" draggable="true" data-sim-item="Cu2+" data-item-kind="oxidante">Cu2+ (oxidante)</button>
+          <button class="sim-chip" draggable="true" data-sim-item="Zn2+" data-item-kind="oxidante">Zn2+ (oxidante)</button>
+        </div>
+        <div class="sim-dropzone" data-sim-dropzone>
+          <h4>Zona de contacto redox</h4>
+          <p data-sim-selected>Mueve aqui un reductor y un oxidante.</p>
+          <small>El sistema valida si realmente hay intercambio electronico.</small>
+        </div>
+      </div>
+
+      <div class="sim-redox-visual" data-sim-redox-visual>
+        <span class="sim-redox-entity" data-redox-left>Reductor</span>
+        <span class="sim-redox-electrons" data-redox-electrons>e- e-</span>
+        <span class="sim-redox-entity" data-redox-right>Oxidante</span>
+      </div>
+
+      <div class="sim-result-box" data-sim-visual>
+        <p class="sim-result__line" data-sim-primary>Sin reaccion redox aun.</p>
+        <p class="sim-result__line" data-sim-secondary>Evidencia visual: pendiente.</p>
+      </div>
+
+      <div class="sim-explanation" data-sim-explanation-panel>
+        <h4>¿Que paso?</h4>
+        <p data-sim-explanation-text>Cuando completes la accion, aqui aparece la explicacion.</p>
+      </div>
+
+      <p class="game__feedback" data-sim-feedback></p>
+      <div class="actions">
+        <button class="btn btn--ghost" data-action="reset-advanced-sim">Reiniciar simulacion</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Modo simulacion: coloca reactivos y observa productos automaticos.</span>
+  </footer>
+
+  <script src="web/assets/js/app.js"></script>
+</body>
+</html>

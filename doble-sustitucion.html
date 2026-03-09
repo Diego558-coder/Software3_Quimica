@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doble sustitucion - Reacciones quimicas</title>
+  <link rel="stylesheet" href="web/assets/css/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">Tema 4</div>
+    <h1>Reaccion de doble sustitucion</h1>
+    <p>Dos compuestos intercambian sus componentes.</p>
+    <div class="hero__actions">
+      <a class="btn btn--ghost" href="index.html">Volver al menu</a>
+    </div>
+  </header>
+
+  <section class="guide">
+    <h3>Glosario</h3>
+    <div class="guide__grid">
+      <div class="guide__item">Reacción de doble sustitución: Dos compuestos en agua intercambian sus iones para formar dos nuevos compuestos diferentes.</div>
+      <div class="guide__item">Ion: Una partícula con carga eléctrica (puede ser positiva o negativa) formada cuando un átomo gana o pierde electrones.</div>
+      <div class="guide__item">Precipitado: Un sólido que aparece cuando mezclas dos soluciones y sus iones se unen formando algo que no se puede disolver en agua.</div>
+      <div class="guide__item">Solubilidad: La capacidad que tiene una sustancia para disolverse en agua (algunos se disuelven fácil, otros casi nunca).</div>
+      <div class="guide__item">Compuesto iónico: Una sustancia formada por iones positivos y negativos unidos entre sí (como la sal de cocina: Na⁺ y Cl⁻).</div>
+      <div class="guide__item">Intercambio iónico: El proceso donde los iones de un compuesto se separan y se vuelven a agrupar con iones del otro compuesto para formar nuevas sustancias.</div>
+    </div>
+  </section>
+
+  <main class="grid">
+    <section class="card game-card" data-game="double">
+      <div class="card__head">
+        <h2>Simulacion guiada</h2>
+        <span class="tag">AB + CD -> AD + CB</span>
+      </div>
+      <p class="game__step"></p>
+      <p class="game__instruction"></p>
+      <div class="game-shell">
+        <div class="game-tray">
+          <button class="game-piece" draggable="true" data-piece="AgNO3">AgNO3</button>
+          <button class="game-piece" draggable="true" data-piece="NaCl">NaCl</button>
+        </div>
+        <div class="game-area">
+          <div class="game-slot" data-slot="reactivo-1">Reactivo 1</div>
+          <div class="game-slot" data-slot="reactivo-2">Reactivo 2</div>
+          <div class="game-slot" data-slot="producto-1">Producto 1</div>
+          <div class="game-slot" data-slot="producto-2">Producto 2</div>
+        </div>
+      </div>
+      <p class="game__feedback"></p>
+      <div class="actions">
+        <button class="btn btn--primary" data-action="reset-game">Reiniciar simulacion</button>
+      </div>
+    </section>
+
+    <section class="card reaction-sim-card" data-advanced-sim data-sim-type="double">
+      <div class="card__head">
+        <h2>Simulacion aplicada</h2>
+        <span class="tag">Doble sustitucion</span>
+      </div>
+      <p class="message">Arrastra dos soluciones acuosas a la zona de mezcla para comprobar si aparece precipitado.</p>
+      <div class="reaction-condition reaction-condition--aqueous">
+        <span class="reaction-condition__icon">💧</span>
+        <p><strong>Regla:</strong> hay reaccion si al intercambiar iones se forma precipitado, gas o agua.</p>
+      </div>
+
+      <div class="sim-image-grid">
+        <figure class="sim-image-card">
+          <img src="web/assets/img/simulations/double_before.svg" alt="Reactivos en doble sustitucion antes de mezclar" loading="lazy">
+          <figcaption>Antes: dos soluciones acuosas</figcaption>
+        </figure>
+        <figure class="sim-image-card">
+          <img src="web/assets/img/simulations/double_after.svg" alt="Resultado con precipitado en doble sustitucion" loading="lazy" data-sim-after-image>
+          <figcaption data-sim-after-caption>Despues: puede aparecer precipitado</figcaption>
+        </figure>
+      </div>
+
+      <div class="sim-layout">
+        <div class="sim-source-list">
+          <button class="sim-chip" draggable="true" data-sim-item="AgNO3" data-item-kind="solution">AgNO3 (aq)</button>
+          <button class="sim-chip" draggable="true" data-sim-item="NaCl" data-item-kind="solution">NaCl (aq)</button>
+          <button class="sim-chip" draggable="true" data-sim-item="NaNO3" data-item-kind="solution">NaNO3 (aq)</button>
+          <button class="sim-chip" draggable="true" data-sim-item="KCl" data-item-kind="solution">KCl (aq)</button>
+        </div>
+        <div class="sim-dropzone" data-sim-dropzone>
+          <h4>Zona de mezcla</h4>
+          <p data-sim-selected>Mueve aqui dos soluciones.</p>
+          <small>Cuando tengas dos, se evalua automaticamente.</small>
+        </div>
+      </div>
+
+      <div class="sim-result-box" data-sim-visual>
+        <p class="sim-result__line" data-sim-primary>Sin mezcla reactiva aun.</p>
+        <p class="sim-result__line" data-sim-secondary>Observacion: sin precipitado.</p>
+      </div>
+
+      <div class="sim-explanation" data-sim-explanation-panel>
+        <h4>¿Que paso?</h4>
+        <p data-sim-explanation-text>Cuando completes la accion, aqui aparece la explicacion.</p>
+      </div>
+
+      <p class="game__feedback" data-sim-feedback></p>
+      <div class="actions">
+        <button class="btn btn--ghost" data-action="reset-advanced-sim">Reiniciar simulacion</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Modo simulacion: sigue el orden para completar el intercambio.</span>
+  </footer>
+
+  <script src="web/assets/js/app.js"></script>
+</body>
+</html>

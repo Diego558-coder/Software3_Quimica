@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#f6fbff"/>
+  <text x="60" y="90" font-size="44" font-family="Arial" fill="#0f172a" font-weight="700">Antes: Zn + CuSO4</text>
+  <rect x="120" y="180" width="240" height="360" rx="20" fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+  <text x="185" y="610" font-size="38" font-family="Arial" fill="#0f172a" font-weight="700">Zn (s)</text>
+  <rect x="520" y="160" width="520" height="420" rx="26" fill="#dbeafe" stroke="#1e3a8a" stroke-width="6"/>
+  <rect x="560" y="360" width="440" height="180" rx="16" fill="#3b82f6" opacity="0.82"/>
+  <text x="670" y="330" font-size="44" font-family="Arial" fill="#0f172a" font-weight="700">CuSO4 (aq)</text>
+  <text x="390" y="380" font-size="80" font-family="Arial" fill="#475569" font-weight="700">+</text>
+</svg>

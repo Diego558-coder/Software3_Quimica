@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIQUMILAB</title>
+    <link rel="stylesheet" href="web/assets/css/styles.css">
+    <script src="web/assets/js/app.js" defer></script>
+</head>
+<body>
+    <header class="hero">
+        <h1>UNIQUMILAB</h1>
+        <p>Elige una reacción, estudia los conceptos, juega
+             y completa la evaluación.</p>
+    </header>
+
+    <main>
+        <section id="home" class="game-menu">
+            <article class="menu-card"><h2>1. Reacción de Oxidación–Reducción</h2><p>Manzana que se oscurece por transferencia de electrones.</p><button class="open-game" data-game="game1">Entrar al juego</button></article>
+            <article class="menu-card"><h2>2. Reacción de Combinación</h2><p>Azúcar y agua forman caramelo con calor controlado.</p><button class="open-game" data-game="game2">Entrar al juego</button></article>
+            <article class="menu-card"><h2>3. Reacción de Descomposición</h2><p>La leche se daña más rápido al aumentar la temperatura.</p><button class="open-game" data-game="game3">Entrar al juego</button></article>
+            <article class="menu-card"><h2>4. Reacción de Desplazamiento</h2><p>Cadena oxidada y aluminio: limpieza por reacción redox.</p><button class="open-game" data-game="game4">Entrar al juego</button></article>
+            <article class="menu-card"><h2>5. Reacción de Doble Sustitución</h2><p>Leche + limón: formación de cuajada por precipitación.</p><button class="open-game" data-game="game5">Entrar al juego</button></article>
+            <article class="menu-card"><h2>6. Reacción de Ácido–Base</h2><p>Indicador de repollo: cambio de pH con ácido y base.</p><button class="open-game" data-game="game6">Entrar al juego</button></article>
+        </section>
+
+        <section id="games" class="hidden">
+            <button id="backHome" class="back-btn">← Volver al menú</button>
+
+            <article id="game1" class="game-screen hidden">
+                <h2>Juego 1: Reacción de Oxidación–Reducción</h2>
+                <p class="scene-label">Escena: Manzana entera sobre una mesa. Haz clic sobre la manzana.</p>
+                <div class="character-guide character-guide--top">
+                    <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guía">
+                    <p id="guide1" class="character-guide__text character-guide__text--lg">Soy tu guía: parte la manzana y te explico cómo ocurre la oxidación y reducción paso a paso.</p>
+                </div>
+                <div class="scene">
+                    <img id="appleNormalImg" class="apple-image clickable" src="image/manzana%20normal.webp" alt="Manzana normal">
+                    <img id="appleCutFreshImg" class="apple-image hidden" src="image/Manzana%20partida%20sin%20oxidar.png" alt="Manzana partida sin oxidar">
+                    <img id="appleCutOxidizedImg" class="apple-image hidden" src="image/Manzana%20partida%20y%20oxidada.png" alt="Manzana partida y oxidada">
+                </div>
+                <p id="effectApple" class="effect">Efecto: La manzana está entera. Haz clic sobre ella para partirla.</p>
+                <button id="btnResetGame1" type="button">Reiniciar juego</button>
+                <div class="explain"><h3>Explicación sencilla</h3><p>La manzana se oscurece porque reacciona con el oxígeno del aire.</p></div>
+                <div class="explain"><h3>Explicación química</h3><p>Al partir la manzana, se rompen células y enzimas como la polifenol oxidasa entran en contacto con el oxígeno. Esas moléculas de la pulpa ceden electrones (oxidación) y el oxígeno los acepta (reducción). Ese proceso forma pigmentos marrones llamados melaninas, por eso la superficie cambia de color con el tiempo.</p></div>
+                <div class="explain"><h3>Paso a paso</h3><p>1) Se expone el interior de la manzana. 2) Enzima + O₂ reaccionan. 3) Se transfieren electrones. 4) Aparecen compuestos marrones.</p></div>
+                <p class="equation">Manzana + O₂ → Manzana oxidada</p>
+                <p class="equation">Ejemplo general redox: Oxidacion + Reduccion -> Reaccion redox</p>
+                <section id="quiz1" class="quiz">
+                    <h3>Evaluación</h3>
+                    <p>¿Qué partícula gana electrones en este juego?</p>
+                    <label><input type="radio" name="q1" value="a"> La pulpa de la manzana</label>
+                    <label><input type="radio" name="q1" value="b"> El oxígeno del aire</label>
+                    <label><input type="radio" name="q1" value="c"> La mesa</label>
+                    <button class="check-quiz" data-question="q1" data-answer="b" data-result="result1">Revisar evaluación</button>
+                    <p id="result1" class="quiz-result"></p>
+                </section>
+                <p id="scoreGame1" class="effect">Puntaje: 0</p>
+            </article>
+
+            <article id="game2" class="game-screen hidden">
+                <h2>Juego 2: Reacción de Combinación</h2>
+                <p class="scene-label">Escena: Mueve la vela hacia la sartén para aplicar calor.</p>
+                <div class="character-guide character-guide--top">
+                    <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guía">
+                    <p id="guide2" class="character-guide__text character-guide__text--lg">Soy tu guía: arrastra la vela debajo de la sartén para calentar. Si te pasas, se quema.</p>
+                </div>
+                <div id="combScene" class="scene comb-scene">
+                    <img id="panBase" class="comb-pan" src="image/sarten_azucar_y_agua.png" alt="Sartén con azúcar y agua">
+                    <img id="panCaramel" class="comb-pan hidden" src="image/sarten_caramelo.png" alt="Sartén con caramelo">
+                    <img id="panBurned" class="comb-pan hidden" src="image/Sarten_quemado.png" alt="Sartén quemado">
+                    <img id="candleMove" class="move-candle" src="image/Veala.png" alt="Vela para mover">
+                </div>
+                <p id="heatText" class="scene-label">Calor aplicado: 0% (acerca la vela a la sartén)</p>
+                <p id="effectCandle" class="effect">Efecto: Sartén con azúcar y agua, lista para calentar.</p>
+                <p id="game2Lose" class="effect hidden">Perdiste: el contenido se quemó. Usa "Reiniciar" para intentarlo otra vez.</p>
+                <p id="game2Status" class="effect hidden"></p>
+                <button id="btnResetGame2" type="button">Reiniciar juego</button>
+                <div class="explain"><h3>Explicación sencilla</h3><p>Cuando el azúcar y el agua reciben calor controlado, se transforman en caramelo.</p></div>
+                <div class="explain"><h3>Explicación química</h3><p>El calor favorece que los componentes iniciales (azúcar + agua) cambien su organización molecular y formen una mezcla nueva: caramelo. Si el calor es excesivo por mucho tiempo, los compuestos se degradan y aparece material negro carbonizado.</p></div>
+                <div class="explain"><h3>Paso a paso</h3><p>1) Azúcar + poca agua en calor. 2) Se disuelven y concentran. 3) Cambian enlaces químicos. 4) Aparece caramelo. 5) Si te pasas, se carboniza.</p></div>
+                <p class="equation">Azúcar + H₂O + calor → Caramelo</p>
+                <p class="equation">Ejemplo general: A + B -> AB</p>
+                <section id="quiz2" class="quiz">
+                    <h3>Evaluación</h3>
+                    <p>¿Qué pasa si aplicas calor más tiempo del necesario?</p>
+                    <label><input type="radio" name="q2" value="a"> Se forma mejor caramelo y sube puntaje</label>
+                    <label><input type="radio" name="q2" value="b"> Se quema y se vuelve carbón (respuesta incorrecta = puntaje 0)</label>
+                    <label><input type="radio" name="q2" value="c"> El azúcar regresa a su estado original</label>
+                    <button class="check-quiz" data-question="q2" data-answer="b" data-result="result2">Revisar evaluación</button>
+                    <p id="result2" class="quiz-result"></p>
+                </section>
+                <p id="scoreGame2" class="effect">Puntaje: 0</p>
+            </article>
+
+            <article id="game3" class="game-screen hidden">
+                <h2>Juego 3: Reacción de Descomposición</h2>
+                <p class="scene-label">Escena: acerca el sol a la leche para simular aumento de temperatura.</p>
+                <div class="character-guide character-guide--top">
+                    <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guía">
+                    <p id="guide3" class="character-guide__text character-guide__text--lg">Instrucción: arrastra el sol cerca de la leche para calentarla. Cuando se dañe, baja para leer la explicación completa y luego responde la evaluación.</p>
+                </div>
+                <div id="decompScene" class="scene decomp-scene">
+                    <img id="milkFreshImg" class="milk-img" src="image/leche.png" alt="Leche fresca">
+                    <img id="milkBadImg" class="milk-img hidden" src="image/leche_dañada.png" alt="Leche dañada">
+                    <img id="sunDrag" class="sun-drag" src="image/sol.webp" alt="Sol para mover">
+                </div>
+                <p id="milkStage" class="scene-label">Estado actual: leche fresca y estable.</p>
+                <p id="effectMilk" class="effect">Efecto: La leche está en buen estado.</p>
+                <button id="btnResetGame3" type="button">Reiniciar juego</button>
+                <div class="explain"><h3>Explicación sencilla</h3><p>Cuando la leche recibe más calor, se daña más rápido.</p></div>
+                <div class="explain"><h3>Explicación química</h3><p>El aumento de temperatura acelera reacciones y crecimiento microbiano en la leche. Se rompen y transforman componentes como proteínas, grasas y azúcares, generando nuevas sustancias (ácidos, compuestos olorosos y agregados) que cambian sabor, olor y textura. Eso es descomposición: una mezcla inicial evoluciona hacia productos más simples y menos estables.</p></div>
+                <div class="explain"><h3>¿Por qué el calor acelera el daño?</h3><p>El calor incrementa la energía cinética de las moléculas y favorece tanto la actividad enzimática como la multiplicación de microorganismos en rangos adecuados. Por eso, al acercar el sol en el juego, el proceso que normalmente tarda más tiempo ocurre más rápido y la leche pasa de fresca a dañada.</p></div>
+                <div class="explain"><h3>Paso a paso</h3><p>1) Leche fresca al inicio. 2) Aumento de temperatura por el sol. 3) Se aceleran transformaciones químicas y biológicas. 4) Aparecen compuestos de descomposición. 5) La leche se daña.</p></div>
+                <p class="equation">AB → A + B</p>
+                <p class="equation">Ejemplo general: AB -> A + B</p>
+                <section id="quiz3" class="quiz">
+                    <h3>Evaluación</h3>
+                    <p>En una reacción de descomposición, normalmente:</p>
+                    <label><input type="radio" name="q3" value="a"> Dos sustancias se unen en una</label>
+                    <label><input type="radio" name="q3" value="b"> Una sustancia se divide en otras más simples</label>
+                    <label><input type="radio" name="q3" value="c"> No cambia ninguna sustancia</label>
+                    <button class="check-quiz" data-question="q3" data-answer="b" data-result="result3">Revisar evaluación</button>
+                    <p id="result3" class="quiz-result"></p>
+                </section>
+                <p id="scoreGame3" class="effect">Puntaje: 0</p>
+            </article>
+
+            <article id="game4" class="game-screen hidden">
+                <h2>Juego 4: Reacción de Desplazamiento</h2>
+                <p class="scene-label">Escena: limpieza de una cadena de plata oxidada en una tina.</p>
+                <div class="character-guide character-guide--top">
+                    <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guía">
+                    <p id="guide4" class="character-guide__text character-guide__text--lg">Instrucción: 1) Arrastra la cadena oxidada a la tina. 2) Arrastra el aluminio a la tina. 3) Frota arrastrando uno sobre otro hasta limpiar la cadena. Luego baja para leer la explicación.</p>
+                </div>
+                <div id="displacementScene" class="scene displacement-scene">
+                    <img id="tubImg" class="tub-img" src="image/Tina.png" alt="Tina con agua">
+                    <img id="chainOxImg" class="drag-item chain-ox" src="image/Cadena_plata_oxidada.png" alt="Cadena de plata oxidada">
+                    <img id="foilImg" class="drag-item foil-item" src="image/papeles%20aluminio.png" alt="Papel aluminio">
+                    <img id="chainCleanImg" class="chain-clean hidden" src="image/cadena.png" alt="Cadena limpia">
+                </div>
+                <p id="rustStage" class="scene-label">Estado actual: cadena oxidada fuera de la tina.</p>
+                <p id="effectRust" class="effect">Efecto: Aún no hay reacción.</p>
+                <button id="btnResetGame4" type="button">Reiniciar juego</button>
+                <div class="explain"><h3>Explicación sencilla</h3><p>La cadena oxidada puede limpiarse cuando interactúa con aluminio en agua.</p></div>
+                <div class="explain"><h3>Explicación química</h3><p>El aluminio es más reactivo y favorece una reacción redox/desplazamiento: la plata de la cadena recupera electrones (se reduce) y el aluminio los cede (se oxida). Así, la capa oscura asociada al sulfuro/óxido de plata se rompe y la superficie vuelve a verse brillante.</p></div>
+                <div class="explain"><h3>¿Por qué debe estar dentro del agua?</h3><p>El agua no es solo “para mojar”: funciona como medio iónico que permite el movimiento de especies cargadas entre la cadena y el aluminio. Sin ese medio, el intercambio de electrones/iones es mucho más lento o casi no ocurre. Además, al estar ambos dentro de la tina, aumenta el área de contacto efectivo durante el frotado, y la reacción se vuelve visible en menos tiempo.</p></div>
+                <div class="explain"><h3>Paso a paso</h3><p>1) Cadena oxidada en agua (medio para transportar iones). 2) Se añade aluminio (metal más reactivo). 3) Al frotar, aumenta el contacto entre superficies. 4) La oxidación se transfiere al aluminio. 5) La cadena recupera brillo.</p></div>
+                <p class="equation">Cadena oxidada + Al → Cadena limpia + Al oxidado</p>
+                <p class="equation">Ejemplo general: A + BC -> AC + B</p>
+                <section id="quiz4" class="quiz">
+                    <h3>Evaluación</h3>
+                    <p>En esta limpieza, ¿qué material ayuda a retirar la oxidación de la cadena?</p>
+                    <label><input type="radio" name="q4" value="a"> Papel aluminio</label>
+                    <label><input type="radio" name="q4" value="b"> Plástico</label>
+                    <label><input type="radio" name="q4" value="c"> Aire seco</label>
+                    <button class="check-quiz" data-question="q4" data-answer="a" data-result="result4">Revisar evaluación</button>
+                    <p id="result4" class="quiz-result"></p>
+                </section>
+                <p id="scoreGame4" class="effect">Puntaje: 0</p>
+            </article>
+
+            <article id="game5" class="game-screen hidden">
+                <h2>Juego 5: Reacción de Doble Sustitución</h2>
+                <p class="scene-label">Escena: separación de cuajada en leche por doble sustitución.</p>
+                <div class="character-guide character-guide--top">
+                    <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guía">
+                    <p id="guide5" class="character-guide__text character-guide__text--lg">La leche parece solo un líquido, pero tiene proteínas invisibles. Para separarlas, necesitamos provocar un intercambio de iones (Doble Sustitución).</p>
+                </div>
+
+                <p id="doubleSubStep" class="scene-label">Paso 1: mueve la cuchara dentro del vaso en círculos para mezclar.</p>
+
+                <div id="doubleSubScene" class="double-sub-scene">
+                    <img id="doubleSubMilk" class="double-sub-milk" src="image/leche.png" alt="Vaso de leche fresca">
+                    <img id="doubleSubSpoon" class="double-sub-item double-sub-spoon" src="image/cuchara.png" alt="Cuchara" draggable="true" data-allow-drag="true">
+                    <img id="doubleSubLemon" class="double-sub-item double-sub-lemon hidden" src="image/limon.png" alt="Rodaja de limón" draggable="true" data-allow-drag="true">
+                </div>
+
+                <p id="doubleSubMixStatus" class="scene-label">Mezcla circular: 0/4 vueltas.</p>
+                <p id="soapStage" class="scene-label">Estado actual: leche fresca, sin precipitado.</p>
+                <p id="effectSoap" class="effect">La leche está lista para mezclar. Haz círculos con la cuchara.</p>
+                <button id="btnResetGame5" type="button">Reiniciar juego</button>
+
+                <div class="explain"><h3>Explicación sencilla</h3><p>Primero mezclas la leche. Luego agregas limón para que cambie y aparezcan grumos (cuajada).</p></div>
+                <div class="explain"><h3>Explicación química</h3><p>Al agregar limón, sus iones H+ alteran las interacciones de las proteínas de la leche (como la caseína). Ocurre un intercambio iónico y cambia la estabilidad del sistema: parte del contenido forma un sólido (precipitado/cuajada) y se separa del suero.</p></div>
+                <div class="explain"><h3>Paso a paso</h3><p>1) Mezclar con cuchara en círculos. 2) Añadir rodaja de limón. 3) Cambia la leche y aparecen grumos. 4) Se evidencia precipitación por doble sustitución/intercambio de iones.</p></div>
+                <p class="equation">Intercambio iónico → formación de precipitado (cuajada)</p>
+                <p class="equation">Ejemplo general: AB + CD -> AD + CB</p>
+                <section id="quiz5" class="quiz">
+                    <h3>Evaluación</h3>
+                    <p>En este juego, ¿qué representa la aparición de grumos en la leche?</p>
+                    <label><input type="radio" name="q5" value="a"> Formación de un precipitado por intercambio iónico</label>
+                    <label><input type="radio" name="q5" value="b"> Solo evaporación del agua sin reacción</label>
+                    <label><input type="radio" name="q5" value="c"> Disolución completa de proteínas</label>
+                    <button class="check-quiz" data-question="q5" data-answer="a" data-result="result5">Revisar evaluación</button>
+                    <p id="result5" class="quiz-result"></p>
+                </section>
+                <p id="scoreGame5" class="effect">Puntaje: 0</p>
+            </article>
+
+            <article id="game6" class="game-screen hidden">
+                <h2>Juego 6: Reacción Ácido–Base</h2>
+                <p class="scene-label">Escena: indicador de repollo con limón y bicarbonato.</p>
+                <div class="character-guide character-guide--top">
+                    <img class="character-guide__img character-guide__img--lg" src="image/Personaje.png" alt="Personaje guía">
+                    <p id="guide6" class="character-guide__text character-guide__text--lg">El repollo morado sirve como indicador natural de pH: en ácido se vuelve rosado y en base cambia hacia azul. El limón aporta ácido cítrico y el bicarbonato aporta una base.</p>
+                </div>
+                <div class="reaction-condition reaction-condition--aqueous">
+                    <span class="reaction-condition__icon">🧪</span>
+                    <p id="acidPhaseLabel"><strong>Fase 1:</strong> ¡Robemos el Limón! Los limones tienen Ácido Cítrico. Arrástralo al vaso para ver qué pasa.</p>
+                </div>
+                <div class="acid-story-layout">
+                    <div class="acid-story-items">
+                        <h4>Materiales para arrastrar</h4>
+                        <img id="acidLemonItem" class="acid-story-item" src="image/limon.png" alt="Limón" draggable="true" data-allow-drag="true">
+                        <img id="acidBicarbonateItem" class="acid-story-item hidden" src="image/bicarbonato.png" alt="Bicarbonato" draggable="true" data-allow-drag="true">
+                    </div>
+                    <div id="acidDropZone" class="acid-story-dropzone">
+                        <h4>Vaso con indicador de repollo</h4>
+                        <img id="acidCabbageImage" class="acid-story-beaker" src="image/repollo.png" alt="Vaso con repollo morado">
+                        <p id="acidDropHint">Suelta aquí el limón para iniciar el cambio de color.</p>
+                    </div>
+                </div>
+                <p id="acidStage" class="scene-label">Estado: vaso de repollo en color original.</p>
+                <p id="phLabel" class="scene-label">pH aproximado: 7.0 (cercano a neutro)</p>
+                <p id="effectAntacid" class="effect">El juego se activa en dos fases: primero limón (ácido) y luego bicarbonato (base).</p>
+                <button id="btnResetGame6" type="button">Reiniciar juego</button>
+                <div class="explain"><h3>Explicación sencilla</h3><p>Con limón baja el pH y el vaso se vuelve rosado; con bicarbonato sube el pH y el vaso cambia a azul.</p></div>
+                <div class="explain"><h3>Explicación química</h3><p>El limón aporta ácido cítrico que aumenta la concentración relativa de H⁺, por eso el indicador de repollo vira a rosado (medio ácido). Luego, el bicarbonato actúa como base, consume acidez y eleva el pH, haciendo que el indicador vire hacia azul (medio básico).</p></div>
+                <div class="explain"><h3>Paso a paso</h3><p>1) Arrastra limón al vaso de repollo. 2) Observa color rosado y pH bajo (&lt;7). 3) Arrastra bicarbonato al vaso rosado. 4) Observa color azul y pH alto (&gt;7).</p></div>
+                <p class="equation">Ácido + Base → Neutralización (aumento del pH)</p>
+                <p class="equation">Ejemplo general: Acido + Base -> Sal + Agua</p>
+                <section id="quiz6" class="quiz">
+                    <h3>Evaluación</h3>
+                    <p>Después del limón y luego bicarbonato, ¿qué secuencia correcta observas?</p>
+                    <label><input type="radio" name="q6" value="a"> Azul → rosado; pH sube y luego baja</label>
+                    <label><input type="radio" name="q6" value="b"> Rosado → azul; pH baja y luego sube</label>
+                    <label><input type="radio" name="q6" value="c"> No cambia color ni pH</label>
+                    <button class="check-quiz" data-question="q6" data-answer="b" data-result="result6">Revisar evaluación</button>
+                    <p id="result6" class="quiz-result"></p>
+                </section>
+                <p id="scoreGame6" class="effect">Puntaje: 0</p>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
